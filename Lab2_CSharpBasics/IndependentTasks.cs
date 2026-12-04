@@ -1,0 +1,2 @@
+using System;
+internal static class IndependentTasks { public static void Run() { string enemyName="Orc"; int attack=30, defense=5, health=80; float speed=3.5f; int damage=Math.Max(0,attack-defense); Console.WriteLine(FormattableString.Invariant($"Enemy {enemyName} | HP: {health} | Speed: {speed:0.0}")); Console.WriteLine($"Enemy {enemyName} deals {damage} damage"); Console.WriteLine($"Player health: {Math.Max(0,100-damage)}"); } }

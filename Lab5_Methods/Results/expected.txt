@@ -1,0 +1,12 @@
+Контрольні значення для консольного застосунку (очікувані, не журнал запуску):
+
+Multiply(6, 7) = 42
+Square(8) = 64
+Increase: 15
+SumEven = 28
+Minimum = 4; Maximum = 12; Average = 8
+Is 17 prime? True
+Is 18 prime? False
+Maximum = 25
+Vowels in Hello World = 3
+5 x 10 = 50

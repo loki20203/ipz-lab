@@ -1,0 +1,5 @@
+Очікувані результати / контрольні значення (не журнал фактичного запуску):
+
+Hello Unity World!
+MyFirstScene: rotation started!
+Cube rotation after 3s: 60 degrees

@@ -1,0 +1,13 @@
+Контрольні значення для консольного застосунку (очікувані, не журнал запуску):
+
+Numbers: 12 7 25 8 18
+Sum = 70; Average = 14; Max = 25
+Count = 4
+After Remove(10): 5, 20, 35
+Value found
+Results (> 10): 20, 35
+Input: 90 85 88 92 81
+Average = 87.2 - Grade: Excellent
+Minimum = 7
+Sum of even elements = 38
+Random numbers vary.

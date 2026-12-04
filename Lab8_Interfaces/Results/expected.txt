@@ -1,0 +1,7 @@
+Контрольні значення для консольного застосунку (очікувані, не журнал запуску):
+
+Enemy took 20 damage!
+Sword and Bow: independent Attack implementations.
+Character: implements movement and attack.
+Circle area: 28.27
+Rectangle area: 20.00

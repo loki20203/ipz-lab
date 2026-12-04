@@ -1,0 +1,9 @@
+Очікувані результати / контрольні значення (не журнал фактичного запуску):
+
+Score after coin: 10
+Score after bonus: 30
+Same GameManager: True
+Music volume: 70%
+Music volume: 40%
+UI achievement: First Victory
+Log achievement: First Victory

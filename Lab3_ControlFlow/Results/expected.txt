@@ -1,0 +1,15 @@
+Контрольні значення для консольного застосунку (очікувані, не журнал запуску):
+
+Input (main): 7, -3, 0
+Score = 15: You win!
+Level 2: Medium
+for: 1 2 3 4 5
+while: 5 4 3 2 1
+Input finished.
+Sum of even numbers (1-50): 650
+
+Input (self): 7, 10, 4
+Odd number
+Sum from 1 to 10: 55
+Season: Spring
+5 x 10 = 50

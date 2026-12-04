@@ -1,0 +1,7 @@
+Контрольні значення для консольного застосунку (очікувані, не журнал запуску):
+
+Warrior attacks!
+Mage casts a spell!
+Healing ally...
+Healer restores health!
+Vehicle, Car and Bicycle: separate Move implementations.

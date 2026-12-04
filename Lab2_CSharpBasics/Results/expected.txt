@@ -1,0 +1,9 @@
+Очікувані результати / контрольні значення (не журнал фактичного запуску):
+
+Sum: 14
+Difference: 6
+Product: 40
+Health > 0: True
+After changed values: Sum: 11; Difference: 5; Product: 24; Health > 0: False
+Enemy Orc deals 25 damage
+Player health: 75
