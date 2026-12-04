@@ -1,0 +1,8 @@
+Контрольні значення для консольного застосунку (очікувані, не журнал запуску):
+
+Name: Anna, Age: 20, Grade: 85
+Updated: Anna, Age: 21, Grade: 90
+Rectangle 1 area: 20
+Rectangle 2 area: 18
+After Drive(120): 85120 km
+Three book entries printed.

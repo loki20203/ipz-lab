@@ -1,0 +1,4 @@
+using System;
+internal sealed class GameManager { public static GameManager Instance { get; }=new(); private GameManager(){} public int Score {get;private set;} public void AddScore(int value)=>Score+=value; }
+internal sealed class AudioManager { public static AudioManager Instance { get; }=new(); private AudioManager(){} public bool IsPlaying {get;private set;} public void PlayMusic()=>IsPlaying=true; }
+internal static class LabDemo { public static void Run(){ var game=GameManager.Instance; game.AddScore(10); game.AddScore(5); AudioManager.Instance.PlayMusic(); var afterReload=GameManager.Instance; Console.WriteLine($"Score: {afterReload.Score}"); Console.WriteLine($"Same GameManager: {ReferenceEquals(game,afterReload)}"); Console.WriteLine($"Music requested: {AudioManager.Instance.IsPlaying}"); Console.WriteLine($"Same AudioManager: {ReferenceEquals(AudioManager.Instance,AudioManager.Instance)}"); } }

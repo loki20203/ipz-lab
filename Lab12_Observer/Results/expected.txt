@@ -1,0 +1,7 @@
+Контрольні значення для консольного застосунку (очікувані, не журнал запуску):
+
+Player health: 80
+Player health: 60
+Direct/Event timing: calculated at runtime (console benchmark)
+Collected Gold Coin; total=1
+Collected Gold Coin; total=2

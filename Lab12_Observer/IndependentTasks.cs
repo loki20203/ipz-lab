@@ -1,0 +1,3 @@
+using System;
+internal sealed class ItemCollector{public event Action<string,int>? OnItemCollected;public int Count{get;private set;}public void Collect(string item){Count++;OnItemCollected?.Invoke(item,Count);}}
+internal static class IndependentTasks{public static void Run(){var c=new ItemCollector();c.OnItemCollected+=(item,count)=>Console.WriteLine("UI: Items = "+count);c.OnItemCollected+=(item,count)=>Console.WriteLine("Pickup sound requested");c.OnItemCollected+=(item,count)=>Console.WriteLine("Statistics: "+count);c.OnItemCollected+=(item,count)=>Console.WriteLine($"Collected {item}; total={count}");c.Collect("Gold Coin");c.Collect("Gold Coin");}}

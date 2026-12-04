@@ -1,0 +1,10 @@
+Контрольні значення для консольного застосунку (очікувані, не журнал запуску):
+
+Score: 15
+Same GameManager: True
+Music requested: True
+Same AudioManager: True
+Settings loaded: Volume=0.6, Quality=2
+Same SettingsManager: True
+
+У консолі звук не відтворюється; у Unity застосовується AudioSource та PlayerPrefs.

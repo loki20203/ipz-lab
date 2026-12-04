@@ -1,0 +1,8 @@
+Контрольні значення для консольного застосунку (очікувані, не журнал запуску):
+
+Spawned: Goblin
+Spawned: Troll
+Spawned: Dragon
+Sword | range=2 | effect=Melee slash
+Bow | range=15 | effect=Arrow shot
+Magic Orb | range=20 | effect=Magic burst

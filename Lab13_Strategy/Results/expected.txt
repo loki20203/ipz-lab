@@ -1,0 +1,11 @@
+Контрольні значення для консольного застосунку (очікувані, не журнал запуску):
+
+Selected: Melee
+Selected: Ranged
+Selected: Magic
+Selected: Ice
+Slow: position=1.00
+Fast: position=3.00
+Dash: position=2.00
+Fast: position=4.00
+Dash: position=6.00

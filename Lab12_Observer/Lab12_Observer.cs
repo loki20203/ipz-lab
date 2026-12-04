@@ -1,0 +1,5 @@
+using System;
+using System.Diagnostics;
+internal sealed class Player { public event Action<int>? OnHealthChanged; public int Health{get;private set;}=100; public void TakeDamage(int amount){int next=Math.Max(0,Health-Math.Max(0,amount));if(next==Health)return;Health=next;OnHealthChanged?.Invoke(Health);} }
+internal static class LabDemo {public static void Run(){var p=new Player();Action<int> ui=hp=>Console.WriteLine("Player health: "+hp);Action<int> audio=hp=>Console.WriteLine("Hit sound requested");p.OnHealthChanged+=ui;p.OnHealthChanged+=audio;p.TakeDamage(20);p.TakeDamage(20);p.OnHealthChanged-=ui;p.OnHealthChanged-=audio; Benchmark();}
+ static void Benchmark(){const int n=100000;long direct=0,events=0;void Direct(int v)=>direct+=v;Action<int> changed=v=>events+=v;Direct(0);changed(0);var sw=Stopwatch.StartNew();for(int i=0;i<n;i++)Direct(i);sw.Stop();Console.WriteLine($"Direct: {sw.Elapsed.TotalMilliseconds:F3} ms");sw.Restart();for(int i=0;i<n;i++)changed(i);sw.Stop();Console.WriteLine($"Event: {sw.Elapsed.TotalMilliseconds:F3} ms; same result: {direct==events}");}}
