@@ -1,0 +1,8 @@
+Очікувані результати / контрольні значення (не журнал фактичного запуску):
+
+Sword attack!
+...and adds fire damage!
+...and slows the enemy!
+Damage: 15, Heal: 5, HP: 90
+Shield OFF
+Damage: 25, Heal: 5, HP: 70

@@ -1,0 +1,10 @@
+Очікувані результати / контрольні значення (не журнал фактичного запуску):
+
+Player: Enter Idle
+Player: Exit Idle
+Player: Enter Run
+Player: Exit Run
+Player: Enter Jump
+Enemy: Enter Patrol
+Enemy: Enter Chase
+Enemy: Enter Attack

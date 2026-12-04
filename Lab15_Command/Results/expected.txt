@@ -1,0 +1,6 @@
+Очікувані результати / контрольні значення (не журнал фактичного запуску):
+
+Execute: Move forward | history=1, redo=0
+Undo: Move forward | history=1, redo=1
+Position: 1
+Stroke 1: True; Stroke 2: False; Crate: True
